@@ -1,0 +1,4 @@
+Generated_Invitations/
+__pycache__/
+*.pyc
+sent_log.txt
